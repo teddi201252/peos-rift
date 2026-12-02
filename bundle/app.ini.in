@@ -25,6 +25,10 @@ height=720
 min_width=800
 min_height=600
 
+# gestures=off: Caps held with the mouse is no gesture over the game
+# (docs/gesture-plan.md, question 4)
+gestures=off
+
 # Resources
 [resources]
 icon=./resources/icon.png
